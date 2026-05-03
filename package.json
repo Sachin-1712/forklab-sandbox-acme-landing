@@ -1,0 +1,15 @@
+{
+  "name": "forklab-sandbox-acme-landing",
+  "version": "1.0.0",
+  "description": "Sandbox landing page for ForkLab Variant Arena demo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/smoke-test.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "author": "ForkLab",
+  "license": "MIT"
+}
